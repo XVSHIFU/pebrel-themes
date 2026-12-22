@@ -95,3 +95,41 @@ Screenshots include the Pebrel application UI, whose rights remain with its orig
 ![Pebrel 实机截图](themes/firefly-cream-keepsake/preview.png)
 
 [下载主题](https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.1.0/firefly-cream-keepsake.pebrel-theme.zip)
+
+## Antigravity Spectrum 系列 · v1.2.0
+
+新增四套遵循 **90-8-2 极光/像素色彩法则** 的 Antigravity 主题（两套纯色极净版 + 两套程序化 2560×1440 极光壁纸版），所有 ANSI 语义色均通过 WCAG 2.1 AA 对比度校验。纯色版附 Windows Pebrel 2.6.81 (3e31a8d) 实机截图，极光版附对应参数渲染预览图。
+
+配置采用 [MIT](LICENSE) 许可，两张程序化生成的极光壁纸按 [CC0-1.0](licenses/CC0-1.0.txt) 发布，无第三方版权素材。本系列为社区原创配色，与 Google 无隶属或背书关系。
+
+### Antigravity 深空像素 · antigravity-dark
+
+深空宇宙底色（`#0b0e14`）与高对比六阶霓虹像素光谱。纯配色主题，无背景图。
+
+![Pebrel 实机截图](themes/antigravity-dark/preview.png)
+
+[下载主题](https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-dark.pebrel-theme.zip)
+
+### Antigravity 空气极光 · antigravity-light
+
+极净空气冷白（`#fbfcfe`）、石墨正文与引力蓝交互。纯配色主题，无背景图，兼容 TUI 反色。
+
+![Pebrel 实机截图](themes/antigravity-light/preview.png)
+
+[下载主题](https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-light.pebrel-theme.zip)
+
+### Antigravity 极光深空 · antigravity-aurora-dark
+
+实底不透明外框、深空边缘极光晕、失重 8-bit 像素点与右下角克制彩虹 `A` 暗纹。
+
+![主题渲染预览](themes/antigravity-aurora-dark/preview.png)
+
+[下载主题](https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-aurora-dark.pebrel-theme.zip)
+
+### Antigravity 极光空气 · antigravity-aurora-light
+
+实底不透明外框、空气冷白四色极光晕与右侧倾斜彩色微胶囊粒子。
+
+![主题渲染预览](themes/antigravity-aurora-light/preview.png)
+
+[下载主题](https://github.com/XVSHIFU/pebrel-themes/releases/download/v1.2.0/antigravity-aurora-light.pebrel-theme.zip)

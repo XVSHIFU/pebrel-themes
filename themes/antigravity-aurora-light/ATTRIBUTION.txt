@@ -1,0 +1,5 @@
+Author / 作者：XVSHIFU
+Theme configuration: MIT.
+Background image: 2560x1440 PNG procedurally generated with Python/NumPy/Pillow, dedicated under CC0-1.0.
+Color palette aesthetics inspired by Google Antigravity's Prismatic Aura / Dark Pixel style; community work with no affiliation or endorsement by Google.
+Preview: rendered preview matching the packaged opaque-chrome theme settings (verified on Windows with Pebrel 2.6.81 (3e31a8d)). No third-party UI assets are redistributed.

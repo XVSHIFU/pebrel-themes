@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "antigravity-light",
+  "revision": 1,
+  "builtin": false,
+  "name": "Antigravity 空气极光 · Light",
+  "appearance": "light",
+  "terminal": {
+    "background": "#fbfcfe",
+    "foreground": "#171a21",
+    "cursor": "#1a63db",
+    "cursor_text": "#ffffff",
+    "cursor_stroke": null,
+    "selection_background": "#d6e6ff",
+    "selection_foreground": "#171a21",
+    "palette": [
+      "#171a21",
+      "#c72d28",
+      "#177548",
+      "#a86200",
+      "#1a63db",
+      "#6f38c5",
+      "#136578",
+      "#dce3ee",
+      "#687489",
+      "#ad221d",
+      "#11633b",
+      "#915300",
+      "#1251bd",
+      "#5c2aa8",
+      "#0e5464",
+      "#f8fafd"
+    ]
+  },
+  "ui": {
+    "background": "#fbfcfe",
+    "sidebar": "#f3f5f9",
+    "foreground": "#171a21",
+    "muted": "#5c6678",
+    "accent": "#1a63db",
+    "selected": "#dce9ff",
+    "border": "#d7dfec",
+    "frame": "#d7dfec",
+    "success": "#177548",
+    "warning": "#a86200",
+    "danger": "#c72d28",
+    "info": "#136578",
+    "derive": false
+  },
+  "typography": {
+    "enabled": false,
+    "ligatures": true,
+    "font_family": null,
+    "font_size": null,
+    "font_weight": null,
+    "line_height": null,
+    "letter_spacing": null,
+    "ui_font_family": null,
+    "ui_font_size": null
+  },
+  "layout": {
+    "divider_width": 1.0,
+    "gutter": 6.0,
+    "radius": 8.0,
+    "shadow": false,
+    "padding_x": null,
+    "padding_y": null
+  },
+  "effects": {
+    "opacity": 100.0,
+    "material": "solid",
+    "blur": "none",
+    "background_image": "",
+    "background_media_kind": "image",
+    "background_image_opacity": null,
+    "background_image_fit": null,
+    "background_image_alignment": null,
+    "background_image_cover_chrome": false,
+    "cursor_shape": null
+  },
+  "metadata": {
+    "author": "XVSHIFU",
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": "Antigravity Spectrum Palette Kit",
+    "background_provenance": "No background image (pure color theme)"
+  },
+  "extensions": {}
+}

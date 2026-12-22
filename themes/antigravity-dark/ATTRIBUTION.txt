@@ -1,0 +1,5 @@
+Author / 作者：XVSHIFU
+Theme configuration: MIT.
+No background image.
+Color palette aesthetics inspired by Google Antigravity's Prismatic Aura / Dark Pixel style; community work with no affiliation or endorsement by Google.
+Preview: real Pebrel 2.6.81 (3e31a8d) window on Windows, with dedicated sample terminal output. Pebrel UI rights remain with its original rightsholders; the theme/media licenses do not relicense third-party UI.

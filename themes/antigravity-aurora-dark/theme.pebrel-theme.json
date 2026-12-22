@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "antigravity-aurora-dark",
+  "revision": 1,
+  "builtin": false,
+  "name": "Antigravity 极光深空 · Aurora Dark",
+  "appearance": "dark",
+  "terminal": {
+    "background": "#0b0e14",
+    "foreground": "#e6ecf5",
+    "cursor": "#ffe047",
+    "cursor_text": "#0b0e14",
+    "cursor_stroke": null,
+    "selection_background": "#243857",
+    "selection_foreground": "#f4f7fc",
+    "palette": [
+      "#171c26",
+      "#f04c8a",
+      "#34d399",
+      "#ffe047",
+      "#5ea2ff",
+      "#b455f6",
+      "#22d3ee",
+      "#d5dfee",
+      "#7d8ca3",
+      "#fb7185",
+      "#4ade80",
+      "#ffec78",
+      "#84baff",
+      "#c084fc",
+      "#67e8f9",
+      "#f4f7fc"
+    ]
+  },
+  "ui": {
+    "background": "#0b0e14",
+    "sidebar": "#07090d",
+    "foreground": "#e6ecf5",
+    "muted": "#8b98ad",
+    "accent": "#5ea2ff",
+    "selected": "#1e2f4b",
+    "border": "#232c40",
+    "frame": "#232c40",
+    "success": "#34d399",
+    "warning": "#ffe047",
+    "danger": "#f04c8a",
+    "info": "#22d3ee",
+    "derive": false
+  },
+  "typography": {
+    "enabled": false,
+    "ligatures": true,
+    "font_family": null,
+    "font_size": null,
+    "font_weight": null,
+    "line_height": null,
+    "letter_spacing": null,
+    "ui_font_family": null,
+    "ui_font_size": null
+  },
+  "layout": {
+    "divider_width": 1.0,
+    "gutter": 6.0,
+    "radius": 8.0,
+    "shadow": false,
+    "padding_x": null,
+    "padding_y": null
+  },
+  "effects": {
+    "opacity": 58.0,
+    "material": "solid",
+    "blur": "none",
+    "background_image": "assets/background.png",
+    "background_media_kind": "image",
+    "background_image_opacity": 100.0,
+    "background_image_fit": "uniform_to_fill",
+    "background_image_alignment": "right",
+    "background_image_cover_chrome": true,
+    "cursor_shape": null
+  },
+  "metadata": {
+    "author": "XVSHIFU",
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": "Antigravity Spectrum Palette Kit",
+    "background_provenance": "Procedurally generated 2560x1440 PNG (CC0-1.0 / MIT)"
+  },
+  "extensions": {}
+}
